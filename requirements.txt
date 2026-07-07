@@ -1,0 +1,11 @@
+streamlit==1.41.1
+google-genai>=0.4.0
+fastapi==0.115.1
+uvicorn==0.30.0
+python-dotenv==1.0.1
+pydantic==2.10.2
+requests==2.32.3
+langchain>=0.1.0
+langchain-google-genai>=0.0.1
+langsmith>=0.1.0
+
